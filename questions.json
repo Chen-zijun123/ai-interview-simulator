@@ -1,0 +1,94 @@
+{
+  "AI产品经理": {
+    "行为面试": [
+      {"id": 1, "zh": "请描述一次你主导产品从0到1的经历，你遇到了哪些挑战，如何解决的？", "en": "Describe a time when you led a product from zero to one. What challenges did you face and how did you overcome them?"},
+      {"id": 2, "zh": "你如何与工程师、设计师跨团队协作推动产品落地？请举例说明。", "en": "How do you collaborate with engineers and designers across teams to drive product delivery? Give an example."},
+      {"id": 3, "zh": "当你的产品方案被上级或客户否定时，你会如何处理？", "en": "When your product proposal is rejected by leadership or clients, how do you handle it?"},
+      {"id": 4, "zh": "请分享一次你基于数据做出关键产品决策的经历。", "en": "Share an experience where you made a critical product decision based on data."},
+      {"id": 5, "zh": "描述一个你必须在紧迫时间内交付产品的项目，你如何管理优先级？", "en": "Describe a project where you had to deliver a product under tight deadlines. How did you manage priorities?"}
+    ],
+    "技术面试": [
+      {"id": 1, "zh": "请解释你对大语言模型（LLM）的理解，以及它们在AI产品中的应用场景。", "en": "Explain your understanding of Large Language Models (LLMs) and their application scenarios in AI products."},
+      {"id": 2, "zh": "如何设计一个AI产品的评估指标体系？请以具体案例说明。", "en": "How would you design an evaluation metrics system for an AI product? Please illustrate with a specific case."},
+      {"id": 3, "zh": "你了解哪些prompt engineering的技巧？如何优化AI产品的输出质量？", "en": "What prompt engineering techniques do you know? How do you optimize the output quality of AI products?"},
+      {"id": 4, "zh": "请解释RAG（检索增强生成）的原理及其在产品中的应用。", "en": "Explain the principles of RAG (Retrieval-Augmented Generation) and its application in products."},
+      {"id": 5, "zh": "如何评估一个AI产品的商业可行性和技术可行性？", "en": "How do you evaluate the business viability and technical feasibility of an AI product?"}
+    ],
+    "综合面试": [
+      {"id": 1, "zh": "你认为AI产品经理与传统产品经理最大的区别是什么？", "en": "What do you think is the biggest difference between an AI product manager and a traditional product manager?"},
+      {"id": 2, "zh": "如果让你设计一款AI面试官产品，你会如何定义核心功能和差异化亮点？", "en": "If you were to design an AI interviewer product, how would you define its core features and differentiating highlights?"},
+      {"id": 3, "zh": "你如何看待AI伦理和产品责任？请举例说明你会在产品设计中如何考虑这些问题。", "en": "What are your views on AI ethics and product responsibility? Give examples of how you would consider these in product design."},
+      {"id": 4, "zh": "请用英文简要介绍你做过的最有成就感的一个AI项目。", "en": "Please briefly introduce in English the AI project you are most proud of."},
+      {"id": 5, "zh": "在AI技术快速迭代的背景下，你如何保持自己的学习能力和行业敏感度？", "en": "In the context of rapidly evolving AI technology, how do you maintain your learning ability and industry sensitivity?"}
+    ]
+  },
+  "AI内容运营": {
+    "行为面试": [
+      {"id": 1, "zh": "请描述一次你策划的爆款内容案例，从创意到执行的过程是怎样的？", "en": "Describe a viral content case you planned. What was the process from ideation to execution?"},
+      {"id": 2, "zh": "你如何利用AI工具提升内容生产效率？请分享具体实践。", "en": "How do you use AI tools to improve content production efficiency? Share specific practices."},
+      {"id": 3, "zh": "当内容数据表现不佳时，你会如何分析和调整策略？", "en": "When content performance data is poor, how do you analyze and adjust your strategy?"},
+      {"id": 4, "zh": "描述一次你与多个利益相关方协调内容策略的经历。", "en": "Describe an experience coordinating content strategy with multiple stakeholders."},
+      {"id": 5, "zh": "你如何平衡内容质量和内容数量之间的关系？", "en": "How do you balance content quality and quantity?"}
+    ],
+    "技术面试": [
+      {"id": 1, "zh": "你使用过哪些AI内容生成工具？请对比它们的优缺点。", "en": "What AI content generation tools have you used? Compare their pros and cons."},
+      {"id": 2, "zh": "如何利用数据分析来优化内容策略？请举例说明你会关注哪些指标。", "en": "How do you use data analysis to optimize content strategy? What metrics do you focus on? Give examples."},
+      {"id": 3, "zh": "请解释SEO的基本原理，以及AI如何影响搜索引擎优化。", "en": "Explain the fundamentals of SEO and how AI impacts search engine optimization."},
+      {"id": 4, "zh": "你如何设计一个A/B测试来验证内容策略的有效性？", "en": "How would you design an A/B test to validate the effectiveness of a content strategy?"},
+      {"id": 5, "zh": "谈谈你对多模态内容（文字、图片、视频）运营的理解。", "en": "Discuss your understanding of multimodal content operations (text, images, video)."}
+    ],
+    "综合面试": [
+      {"id": 1, "zh": "你认为AI内容运营和传统内容运营的核心区别是什么？", "en": "What do you think is the core difference between AI content operations and traditional content operations?"},
+      {"id": 2, "zh": "在AI生成内容日益普及的今天，人类内容创作者的价值在哪里？", "en": "With AI-generated content becoming increasingly prevalent, where does the value of human content creators lie?"},
+      {"id": 3, "zh": "如果让你从零搭建一个AI内容运营体系，你会如何规划？", "en": "If you were to build an AI content operations system from scratch, how would you plan it?"},
+      {"id": 4, "zh": "Please describe your experience with content strategy in English.", "en": "Please describe your experience with content strategy in English."},
+      {"id": 5, "zh": "你如何看待内容行业的未来趋势？AI将如何改变这个行业？", "en": "What do you think about the future trends of the content industry? How will AI change this industry?"}
+    ]
+  },
+  "营销增长运营": {
+    "行为面试": [
+      {"id": 1, "zh": "请分享一个你主导的成功增长案例，关键的增长杠杆是什么？", "en": "Share a successful growth case you led. What was the key growth lever?"},
+      {"id": 2, "zh": "你如何设定和拆解增长目标？请描述你的方法论。", "en": "How do you set and break down growth goals? Describe your methodology."},
+      {"id": 3, "zh": "描述一次增长实验失败的经历，你从中学到了什么？", "en": "Describe a failed growth experiment experience. What did you learn from it?"},
+      {"id": 4, "zh": "你如何与产品、销售团队协作推动增长？", "en": "How do you collaborate with product and sales teams to drive growth?"},
+      {"id": 5, "zh": "在资源有限的情况下，你如何确定增长优先级？", "en": "With limited resources, how do you prioritize growth initiatives?"}
+    ],
+    "技术面试": [
+      {"id": 1, "zh": "你熟悉哪些增长模型（如AARRR）？请结合实际案例说明如何应用。", "en": "What growth models are you familiar with (e.g., AARRR)? Explain with practical cases."},
+      {"id": 2, "zh": "如何利用AI和数据驱动的方式进行用户分群和精准营销？", "en": "How do you use AI and data-driven approaches for user segmentation and targeted marketing?"},
+      {"id": 3, "zh": "你使用过哪些营销自动化工具？请评估它们的效果。", "en": "What marketing automation tools have you used? Evaluate their effectiveness."},
+      {"id": 4, "zh": "如何设计一个完整的用户生命周期营销策略？", "en": "How would you design a complete user lifecycle marketing strategy?"},
+      {"id": 5, "zh": "请解释CAC、LTV、ROI等关键指标，以及如何优化它们。", "en": "Explain key metrics like CAC, LTV, ROI, and how to optimize them."}
+    ],
+    "综合面试": [
+      {"id": 1, "zh": "你认为AI时代营销增长运营最大的机遇和挑战是什么？", "en": "What do you think are the biggest opportunities and challenges for marketing growth operations in the AI era?"},
+      {"id": 2, "zh": "如果让你负责一个全新产品的增长，你的前30天计划是什么？", "en": "If you were responsible for the growth of a new product, what would your first 30-day plan be?"},
+      {"id": 3, "zh": "你如何看待增长黑客和品牌建设之间的关系？", "en": "How do you view the relationship between growth hacking and brand building?"},
+      {"id": 4, "zh": "Please explain your growth strategy framework in English.", "en": "Please explain your growth strategy framework in English."},
+      {"id": 5, "zh": "在隐私政策日益严格的趋势下，增长策略应如何调整？", "en": "With increasingly strict privacy policies, how should growth strategies be adjusted?"}
+    ]
+  },
+  "自定义": {
+    "行为面试": [
+      {"id": 1, "zh": "请描述一次你在工作中遇到的最大挑战，以及你是如何克服的。", "en": "Describe the biggest challenge you've faced at work and how you overcame it."},
+      {"id": 2, "zh": "你如何处理与同事或上级的意见分歧？", "en": "How do you handle disagreements with colleagues or superiors?"},
+      {"id": 3, "zh": "请分享一个你主动承担额外责任的经历。", "en": "Share an experience where you proactively took on additional responsibilities."},
+      {"id": 4, "zh": "你如何管理自己的时间和优先级？", "en": "How do you manage your time and priorities?"},
+      {"id": 5, "zh": "描述一次你在压力下做决策的经历。", "en": "Describe a time when you made a decision under pressure."}
+    ],
+    "技术面试": [
+      {"id": 1, "zh": "请介绍你擅长的技术领域及其核心概念。", "en": "Please introduce your area of technical expertise and its core concepts."},
+      {"id": 2, "zh": "你如何持续学习和跟进新技术？", "en": "How do you continuously learn and keep up with new technologies?"},
+      {"id": 3, "zh": "请描述一个你解决过的技术难题。", "en": "Describe a technical problem you have solved."},
+      {"id": 4, "zh": "你如何评估一个技术方案的优劣？", "en": "How do you evaluate the pros and cons of a technical solution?"},
+      {"id": 5, "zh": "请谈谈你对所在领域技术趋势的看法。", "en": "Discuss your views on technology trends in your field."}
+    ],
+    "综合面试": [
+      {"id": 1, "zh": "请做一个简短的自我介绍。", "en": "Please give a brief self-introduction."},
+      {"id": 2, "zh": "你为什么对这个岗位感兴趣？", "en": "Why are you interested in this position?"},
+      {"id": 3, "zh": "你的职业规划是什么？", "en": "What are your career plans?"},
+      {"id": 4, "zh": "Please introduce yourself in English.", "en": "Please introduce yourself in English."},
+      {"id": 5, "zh": "你还有什么想了解的问题吗？", "en": "Do you have any questions you'd like to ask?"}
+    ]
+  }
+}

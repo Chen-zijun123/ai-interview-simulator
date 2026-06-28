@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Mock Interview - AI模拟面试官</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ==================== 页面容器 ==================== -->
+  <div id="app">
+
+    <!-- ========== 首页 ========== -->
+    <section id="page-home" class="page active">
+      <div class="home-container">
+        <div class="home-icon">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="16" fill="url(#grad1)"/>
+            <path d="M20 26C20 23.7909 21.7909 22 24 22H40C42.2091 22 44 23.7909 44 26V38C44 40.2091 42.2091 42 40 42H24C21.7909 42 20 40.2091 20 38V26Z" stroke="white" stroke-width="2.5" fill="none"/>
+            <circle cx="28" cy="32" r="2" fill="white"/>
+            <circle cx="36" cy="32" r="2" fill="white"/>
+            <path d="M28 37C28 37 30 39 32 39C34 39 36 37 36 37" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="grad1" x1="0" y1="0" x2="64" y2="64">
+                <stop stop-color="#6366f1"/>
+                <stop offset="1" stop-color="#8b5cf6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h1 class="home-title">AI Mock Interview</h1>
+        <p class="home-subtitle">模拟真实面试场景，AI 面试官助你从容应对每一次挑战</p>
+        <div class="home-features">
+          <div class="feature-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>多岗位覆盖</span>
+          </div>
+          <div class="feature-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>AI 深度提问</span>
+          </div>
+          <div class="feature-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>多维反馈报告</span>
+          </div>
+        </div>
+        <button class="btn-primary btn-large" id="btn-start" onclick="goToPosition()">
+          开始面试
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <div class="home-actions">
+          <button class="btn-text" onclick="goToHistory()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            历史记录
+          </button>
+          <button class="btn-text" id="btn-settings-toggle" onclick="toggleSettingsModal()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+            设置
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 岗位选择 ========== -->
+    <section id="page-position" class="page">
+      <div class="page-header">
+        <button class="btn-back" onclick="goToHome()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="step-indicator">
+          <span class="step active">1</span><span class="step-line"></span><span class="step">2</span><span class="step-line"></span><span class="step">3</span>
+        </div>
+      </div>
+      <div class="page-content">
+        <h2 class="page-title">选择面试岗位</h2>
+        <p class="page-desc">选择你希望面试的目标岗位</p>
+        <div class="card-grid" id="position-grid">
+          <div class="select-card" data-value="AI产品经理" onclick="selectPosition(this)">
+            <div class="select-card-icon" style="background:#eef2ff;color:#6366f1">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <div class="select-card-text">
+              <h3>AI产品经理</h3>
+              <p>AI Product Manager</p>
+            </div>
+          </div>
+          <div class="select-card" data-value="AI内容运营" onclick="selectPosition(this)">
+            <div class="select-card-icon" style="background:#f0fdf4;color:#22c55e">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            </div>
+            <div class="select-card-text">
+              <h3>AI内容运营</h3>
+              <p>AI Content Operations</p>
+            </div>
+          </div>
+          <div class="select-card" data-value="营销增长运营" onclick="selectPosition(this)">
+            <div class="select-card-icon" style="background:#fff7ed;color:#f97316">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div class="select-card-text">
+              <h3>营销增长运营</h3>
+              <p>Marketing & Growth Operations</p>
+            </div>
+          </div>
+          <div class="select-card" data-value="custom" onclick="toggleCustomInput()">
+            <div class="select-card-icon" style="background:#faf5ff;color:#a855f7">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+            </div>
+            <div class="select-card-text">
+              <h3>自定义岗位</h3>
+              <p>Custom Position</p>
+            </div>
+          </div>
+        </div>
+        <div id="custom-input-wrapper" class="custom-input-wrapper hidden">
+          <input type="text" id="custom-position" class="input" placeholder="请输入你期望的面试岗位..." />
+          <button class="btn-primary" onclick="confirmCustomPosition()">确认</button>
+        </div>
+        <div class="page-footer">
+          <button class="btn-primary btn-large" id="btn-next-type" disabled onclick="goToType()">下一步</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 面试类型选择 ========== -->
+    <section id="page-type" class="page">
+      <div class="page-header">
+        <button class="btn-back" onclick="goToPosition()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="step-indicator">
+          <span class="step done">✓</span><span class="step-line"></span><span class="step active">2</span><span class="step-line"></span><span class="step">3</span>
+        </div>
+      </div>
+      <div class="page-content">
+        <h2 class="page-title">选择面试类型</h2>
+        <p class="page-desc">选择适合你的面试类型</p>
+        <div class="card-grid" id="type-grid">
+          <div class="select-card" data-value="行为面试" onclick="selectType(this)">
+            <div class="select-card-icon" style="background:#eff6ff;color:#3b82f6">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="select-card-text">
+              <h3>行为面试</h3>
+              <p>Behavioral Interview — 考察软技能与沟通表达</p>
+            </div>
+          </div>
+          <div class="select-card" data-value="技术面试" onclick="selectType(this)">
+            <div class="select-card-icon" style="background:#fef3c7;color:#f59e0b">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div class="select-card-text">
+              <h3>技术面试</h3>
+              <p>Technical Interview — 考察专业技能与知识深度</p>
+            </div>
+          </div>
+          <div class="select-card" data-value="综合面试" onclick="selectType(this)">
+            <div class="select-card-icon" style="background:#fce7f3;color:#ec4899">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="select-card-text">
+              <h3>综合面试</h3>
+              <p>Comprehensive Interview — 全方位综合评估</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer">
+          <button class="btn-primary btn-large" id="btn-next-settings" disabled onclick="goToSettings()">下一步</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 面试设置 ========== -->
+    <section id="page-settings" class="page">
+      <div class="page-header">
+        <button class="btn-back" onclick="goToType()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="step-indicator">
+          <span class="step done">✓</span><span class="step-line"></span><span class="step done">✓</span><span class="step-line"></span><span class="step active">3</span>
+        </div>
+      </div>
+      <div class="page-content">
+        <h2 class="page-title">面试设置</h2>
+        <p class="page-desc">配置你的面试参数</p>
+        <div class="settings-form">
+          <div class="settings-card">
+            <div class="setting-item">
+              <div class="setting-info">
+                <h3>限时模式</h3>
+                <p>开启后每道题将有时间限制</p>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="time-limit-toggle" onchange="toggleTimeLimit()">
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div id="time-limit-options" class="time-options hidden">
+              <button class="time-chip" data-time="2" onclick="selectTime(this)">2 分钟</button>
+              <button class="time-chip" data-time="3" onclick="selectTime(this)">3 分钟</button>
+              <button class="time-chip" data-time="5" onclick="selectTime(this)">5 分钟</button>
+            </div>
+          </div>
+          <div class="settings-card">
+            <div class="setting-item">
+              <div class="setting-info">
+                <h3>API Key 配置</h3>
+                <p>使用 DeepSeek API 驱动 AI 面试官</p>
+              </div>
+            </div>
+            <div class="api-key-area">
+              <input type="password" id="api-key-input" class="input" placeholder="请输入你的 DeepSeek API Key..." />
+              <button class="btn-text" onclick="toggleApiKeyVisibility()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+            <p class="setting-hint">API Key 仅保存在本地浏览器中，不会上传至任何服务器</p>
+          </div>
+          <div class="settings-summary">
+            <div class="summary-item">
+              <span class="summary-label">岗位</span>
+              <span class="summary-value" id="summary-position">-</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">类型</span>
+              <span class="summary-value" id="summary-type">-</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">时长</span>
+              <span class="summary-value" id="summary-time">不限时</span>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer">
+          <button class="btn-primary btn-large" id="btn-start-interview" onclick="startInterview()">开始面试</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 面试界面 ========== -->
+    <section id="page-interview" class="page">
+      <div class="interview-header">
+        <div class="interview-header-left">
+          <div class="interview-avatar">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/></svg>
+          </div>
+          <div>
+            <div class="interview-title">AI 面试官</div>
+            <div class="interview-subtitle" id="interview-info">-</div>
+          </div>
+        </div>
+        <div class="interview-header-right">
+          <div class="timer" id="timer-display">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span id="timer-text">--:--</span>
+          </div>
+          <button class="btn-text btn-end" onclick="endInterview()">结束面试</button>
+        </div>
+      </div>
+      <div class="chat-container" id="chat-container">
+        <div class="chat-messages" id="chat-messages">
+          <!-- 动态生成 -->
+        </div>
+        <div class="chat-input-area">
+          <div class="chat-input-wrapper">
+            <textarea id="chat-input" class="chat-input" placeholder="输入你的回答..." rows="1" onkeydown="handleChatKeydown(event)" oninput="autoResize(this)"></textarea>
+            <button class="btn-send" id="btn-send" onclick="sendMessage()">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 反馈报告 ========== -->
+    <section id="page-report" class="page">
+      <div class="page-header">
+        <button class="btn-back" onclick="goToHome()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <span class="report-badge">面试报告</span>
+      </div>
+      <div class="report-content">
+        <div class="report-header">
+          <h2>面试反馈报告</h2>
+          <p id="report-meta">-</p>
+        </div>
+        <div class="report-score-circle" id="report-score-circle">
+          <svg viewBox="0 0 120 120" width="120" height="120">
+            <circle cx="60" cy="60" r="52" fill="none" stroke="#e5e7eb" stroke-width="8"/>
+            <circle id="score-ring" cx="60" cy="60" r="52" fill="none" stroke="url(#scoreGrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="0 1000"/>
+            <text x="60" y="55" text-anchor="middle" class="score-text" id="score-text">0</text>
+            <text x="60" y="72" text-anchor="middle" class="score-label">综合评分</text>
+            <defs>
+              <linearGradient id="scoreGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#6366f1"/>
+                <stop offset="1" stop-color="#8b5cf6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="report-radar">
+          <h3>五维能力雷达</h3>
+          <canvas id="radar-chart" width="320" height="320"></canvas>
+          <div class="radar-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#6366f1"></span>逻辑表达</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#22c55e"></span>专业度</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#f59e0b"></span>应变能力</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#ec4899"></span>岗位匹配度</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#3b82f6"></span>英语能力</span>
+          </div>
+        </div>
+        <div class="report-detail" id="report-detail">
+          <h3>详细反馈</h3>
+          <div id="feedback-content"></div>
+        </div>
+        <div class="report-qa" id="report-qa">
+          <h3>问答回顾</h3>
+          <div id="qa-content"></div>
+        </div>
+        <div class="report-actions">
+          <button class="btn-primary" onclick="retryInterview()">重新面试</button>
+          <button class="btn-secondary" onclick="goToHome()">返回首页</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 历史记录 ========== -->
+    <section id="page-history" class="page">
+      <div class="page-header">
+        <button class="btn-back" onclick="goToHome()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <span class="report-badge">历史记录</span>
+      </div>
+      <div class="history-content">
+        <h2 class="page-title">面试历史</h2>
+        <div id="history-list" class="history-list">
+          <div class="empty-state">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.3"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <p>暂无面试记录</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== API Key 设置弹窗 ========== -->
+    <div id="settings-modal" class="modal-overlay hidden">
+      <div class="modal">
+        <div class="modal-header">
+          <h3>设置</h3>
+          <button class="btn-close" onclick="toggleSettingsModal()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label>DeepSeek API Key</label>
+            <input type="password" id="modal-api-key" class="input" placeholder="sk-..." />
+            <p class="setting-hint">获取地址：<a href="https://platform.deepseek.com/api_keys" target="_blank">platform.deepseek.com</a></p>
+          </div>
+          <div class="form-group">
+            <label>语言偏好</label>
+            <div class="lang-toggle">
+              <button class="lang-btn active" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+              <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+              <button class="lang-btn" data-lang="mixed" onclick="setLanguage('mixed')">中英混合</button>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn-secondary" onclick="toggleSettingsModal()">取消</button>
+          <button class="btn-primary" onclick="saveSettings()">保存设置</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== Loading ========== -->
+    <div id="loading-overlay" class="modal-overlay hidden">
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p id="loading-text">加载中...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
